@@ -6,7 +6,7 @@ An interactive, research-grade machine learning visualizer built with **Streamli
 
 ## 📸 Preview
 
-> _Add a screenshot of your app here — `docs/preview.png`_
+ ``
 
 ---
 
