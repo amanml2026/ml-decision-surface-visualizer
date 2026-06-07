@@ -156,5 +156,5 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  Built with ❤️ for ML researchers and learners
+  Built with ❤️ for ML learners
 </p>
